@@ -71,6 +71,7 @@ export async function preprocessScan(req: Request, res: Response, next: NextFunc
       res.status(422).json({
         success: false,
         error: ppResult.error || 'Barcode too damaged to recover',
+        error_type: ppResult.error_type,          // Part A classification
         preprocessing: {
           variants_tried: ppResult.variants_tried ?? 0,
           pipeline_log:   ppResult.pipeline_log   ?? [],

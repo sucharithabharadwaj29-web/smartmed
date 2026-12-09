@@ -786,13 +786,6 @@ def preprocess():
     return jsonify(result)
 
 
-if __name__ == "__main__":
-    import sys
-    port = int(sys.argv[1]) if len(sys.argv) > 1 else 5001
-    log.info("SmartMed preprocessing service v2 starting on port %d", port)
-    app.run(host="0.0.0.0", port=port, debug=False)
-
-
 # ─────────────────────────────────────────────────────────────────────────────
 # Multi-frame de-glare  (Part B — experimental)
 # ─────────────────────────────────────────────────────────────────────────────
