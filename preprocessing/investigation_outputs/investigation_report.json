@@ -1,0 +1,2987 @@
+[
+  {
+    "name": "crumpled_foil_mild",
+    "shape": [
+      300,
+      300
+    ],
+    "quality": {
+      "mean_intensity": 186.2,
+      "contrast_std": 98.6,
+      "blur_laplacian": 3345.8,
+      "noise_score": 13.0,
+      "glare_fraction": 0.4218,
+      "bright_fraction": 0.5523,
+      "dark_fraction": 0.2112,
+      "local_variance_mean": 3101.7,
+      "is_blurry": false,
+      "is_noisy": true,
+      "has_glare": true
+    },
+    "localisation": {
+      "localised": false,
+      "method": "none"
+    },
+    "pipeline": {
+      "success": false,
+      "winning_stage": "-",
+      "variants_tried": 26,
+      "total_ms": 288.7
+    },
+    "variant_log": [
+      {
+        "variant": "original",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 18.2,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 5.1
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 4.0
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 4.3
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 4.6
+          }
+        }
+      },
+      {
+        "variant": "grayscale",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 22.2,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 6.2
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 5.8
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 4.8
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 5.3
+          }
+        }
+      },
+      {
+        "variant": "clahe_8x8",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 19.6,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 6.3
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 5.4
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 4.8
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 3.1
+          }
+        }
+      },
+      {
+        "variant": "clahe_4x4",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 21.0,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 5.0
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 6.2
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 5.3
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 4.4
+          }
+        }
+      },
+      {
+        "variant": "clahe_otsu",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 21.2,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 7.4
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 5.7
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 4.0
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 4.1
+          }
+        }
+      },
+      {
+        "variant": "clahe4_otsu",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 14.1,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 3.8
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 3.4
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 2.9
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 3.9
+          }
+        }
+      },
+      {
+        "variant": "adaptive_mean",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 16.9,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 6.2
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 4.0
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 3.3
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 3.4
+          }
+        }
+      },
+      {
+        "variant": "adaptive_gauss",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 23.9,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 6.7
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 7.2
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 5.0
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 4.8
+          }
+        }
+      },
+      {
+        "variant": "sharpen_clahe_otsu",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 20.3,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 6.0
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 5.5
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 3.9
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 4.9
+          }
+        }
+      },
+      {
+        "variant": "inverted_otsu",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 18.0,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 5.2
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 3.9
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 4.3
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 4.6
+          }
+        }
+      },
+      {
+        "variant": "morph2",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 19.7,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 5.9
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 5.3
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 3.7
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 4.8
+          }
+        }
+      },
+      {
+        "variant": "denoise_otsu",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 23.2,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 6.1
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 5.6
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 5.5
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 6.0
+          }
+        }
+      },
+      {
+        "variant": "clahe_otsu_2x",
+        "shape": [
+          600,
+          600
+        ],
+        "any_success": false,
+        "total_ms": 93.0,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 26.8
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 23.0
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 20.5
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 22.5
+          }
+        }
+      },
+      {
+        "variant": "denoise_otsu_2x",
+        "shape": [
+          600,
+          600
+        ],
+        "any_success": false,
+        "total_ms": 79.5,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 22.0
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 19.3
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 18.0
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 20.1
+          }
+        }
+      }
+    ],
+    "successful_variants": 0
+  },
+  {
+    "name": "crumpled_foil_moderate",
+    "shape": [
+      300,
+      300
+    ],
+    "quality": {
+      "mean_intensity": 188.1,
+      "contrast_std": 92.4,
+      "blur_laplacian": 3147.5,
+      "noise_score": 12.0,
+      "glare_fraction": 0.3845,
+      "bright_fraction": 0.5071,
+      "dark_fraction": 0.1803,
+      "local_variance_mean": 2585.8,
+      "is_blurry": false,
+      "is_noisy": true,
+      "has_glare": true
+    },
+    "localisation": {
+      "localised": false,
+      "method": "none"
+    },
+    "pipeline": {
+      "success": false,
+      "winning_stage": "-",
+      "variants_tried": 26,
+      "total_ms": 436.4
+    },
+    "variant_log": [
+      {
+        "variant": "original",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 19.0,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 4.6
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 5.1
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 4.7
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 4.7
+          }
+        }
+      },
+      {
+        "variant": "grayscale",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 24.6,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 10.7
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 4.3
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 4.2
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 5.2
+          }
+        }
+      },
+      {
+        "variant": "clahe_8x8",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 18.0,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 5.7
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 4.8
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 4.9
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 2.6
+          }
+        }
+      },
+      {
+        "variant": "clahe_4x4",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 22.5,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 7.4
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 5.6
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 5.4
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 4.1
+          }
+        }
+      },
+      {
+        "variant": "clahe_otsu",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 24.0,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 7.1
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 6.9
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 5.0
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 4.8
+          }
+        }
+      },
+      {
+        "variant": "clahe4_otsu",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 20.9,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 4.1
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 4.7
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 4.8
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 7.3
+          }
+        }
+      },
+      {
+        "variant": "adaptive_mean",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 23.4,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 6.9
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 6.6
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 4.1
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 5.7
+          }
+        }
+      },
+      {
+        "variant": "adaptive_gauss",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 33.1,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 9.2
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 8.0
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 8.0
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 7.8
+          }
+        }
+      },
+      {
+        "variant": "sharpen_clahe_otsu",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 24.0,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 8.5
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 6.4
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 4.1
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 4.9
+          }
+        }
+      },
+      {
+        "variant": "inverted_otsu",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 23.6,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 7.4
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 7.7
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 4.2
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 4.2
+          }
+        }
+      },
+      {
+        "variant": "morph2",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 19.8,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 6.0
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 4.9
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 3.8
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 4.9
+          }
+        }
+      },
+      {
+        "variant": "denoise_otsu",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 20.8,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 7.0
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 4.7
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 4.5
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 4.5
+          }
+        }
+      },
+      {
+        "variant": "clahe_otsu_2x",
+        "shape": [
+          600,
+          600
+        ],
+        "any_success": false,
+        "total_ms": 79.1,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 23.3
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 20.9
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 17.0
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 17.8
+          }
+        }
+      },
+      {
+        "variant": "denoise_otsu_2x",
+        "shape": [
+          600,
+          600
+        ],
+        "any_success": false,
+        "total_ms": 76.8,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 22.6
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 21.2
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 17.3
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 15.5
+          }
+        }
+      }
+    ],
+    "successful_variants": 0
+  },
+  {
+    "name": "crumpled_foil_severe",
+    "shape": [
+      300,
+      300
+    ],
+    "quality": {
+      "mean_intensity": 188.9,
+      "contrast_std": 82.3,
+      "blur_laplacian": 3592.5,
+      "noise_score": 11.8,
+      "glare_fraction": 0.4335,
+      "bright_fraction": 0.4713,
+      "dark_fraction": 0.1248,
+      "local_variance_mean": 1985.7,
+      "is_blurry": false,
+      "is_noisy": true,
+      "has_glare": true
+    },
+    "localisation": {
+      "localised": true,
+      "method": "contour_quad",
+      "warped_shape": [
+        74,
+        46
+      ]
+    },
+    "pipeline": {
+      "success": false,
+      "winning_stage": "-",
+      "variants_tried": 28,
+      "total_ms": 355.0
+    },
+    "variant_log": [
+      {
+        "variant": "original",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 14.9,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 5.7
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 3.7
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 2.9
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 2.5
+          }
+        }
+      },
+      {
+        "variant": "grayscale",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 14.8,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 4.8
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 4.5
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 2.9
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 2.6
+          }
+        }
+      },
+      {
+        "variant": "clahe_8x8",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 22.8,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 5.7
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 5.8
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 5.5
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 5.8
+          }
+        }
+      },
+      {
+        "variant": "clahe_4x4",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 24.9,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 6.3
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 7.5
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 5.6
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 5.3
+          }
+        }
+      },
+      {
+        "variant": "clahe_otsu",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 27.3,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 7.7
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 7.4
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 5.9
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 6.2
+          }
+        }
+      },
+      {
+        "variant": "clahe4_otsu",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 13.9,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 4.2
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 3.5
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 3.0
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 3.1
+          }
+        }
+      },
+      {
+        "variant": "adaptive_mean",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 25.0,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 10.3
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 6.7
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 4.2
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 3.8
+          }
+        }
+      },
+      {
+        "variant": "adaptive_gauss",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 19.8,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 4.7
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 5.4
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 5.7
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 4.0
+          }
+        }
+      },
+      {
+        "variant": "sharpen_clahe_otsu",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 15.1,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 4.0
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 4.6
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 3.2
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 3.2
+          }
+        }
+      },
+      {
+        "variant": "inverted_otsu",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 14.2,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 3.5
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 4.4
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 3.4
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 2.9
+          }
+        }
+      },
+      {
+        "variant": "morph2",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 14.4,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 3.7
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 3.6
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 4.0
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 3.1
+          }
+        }
+      },
+      {
+        "variant": "denoise_otsu",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 15.4,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 3.6
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 3.9
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 3.7
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 4.1
+          }
+        }
+      },
+      {
+        "variant": "perspective_quad",
+        "shape": [
+          643,
+          400
+        ],
+        "any_success": false,
+        "total_ms": 50.8,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 16.5
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 16.0
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 9.5
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 8.8
+          }
+        }
+      },
+      {
+        "variant": "perspective_quad_otsu",
+        "shape": [
+          643,
+          400
+        ],
+        "any_success": false,
+        "total_ms": 35.8,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 14.6
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 8.3
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 6.8
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 6.0
+          }
+        }
+      },
+      {
+        "variant": "clahe_otsu_2x",
+        "shape": [
+          600,
+          600
+        ],
+        "any_success": false,
+        "total_ms": 51.5,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 14.2
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 13.5
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 11.0
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 12.7
+          }
+        }
+      },
+      {
+        "variant": "denoise_otsu_2x",
+        "shape": [
+          600,
+          600
+        ],
+        "any_success": false,
+        "total_ms": 64.3,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 20.6
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 21.7
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 10.1
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 11.8
+          }
+        }
+      }
+    ],
+    "successful_variants": 0
+  },
+  {
+    "name": "torn_label_corner",
+    "shape": [
+      300,
+      300
+    ],
+    "quality": {
+      "mean_intensity": 193.8,
+      "contrast_std": 108.9,
+      "blur_laplacian": 7040.0,
+      "noise_score": 19.3,
+      "glare_fraction": 0.76,
+      "bright_fraction": 0.76,
+      "dark_fraction": 0.24,
+      "local_variance_mean": 4120.5,
+      "is_blurry": false,
+      "is_noisy": true,
+      "has_glare": true
+    },
+    "localisation": {
+      "localised": true,
+      "method": "zxingcpp_corners",
+      "corners": [
+        [
+          50,
+          50
+        ],
+        [
+          249,
+          50
+        ],
+        [
+          249,
+          249
+        ],
+        [
+          50,
+          249
+        ]
+      ],
+      "side_top": 199.0,
+      "side_bot": 199.0,
+      "side_left": 199.0,
+      "side_right": 199.0,
+      "angle_deg": 0.0,
+      "skew_horizontal": 0.0,
+      "skew_vertical": 0.0
+    },
+    "pipeline": {
+      "success": true,
+      "winning_stage": "original",
+      "variants_tried": 1,
+      "total_ms": 3.1
+    },
+    "variant_log": [
+      {
+        "variant": "original",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": true,
+        "total_ms": 20.9,
+        "binarizers": {
+          "LocalAverage": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 5.6
+          },
+          "GlobalHistogram": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 5.8
+          },
+          "FixedThreshold": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 5.0
+          },
+          "BoolCast": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 4.3
+          }
+        },
+        "first_success_binarizer": "LocalAverage",
+        "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST0"
+      },
+      {
+        "variant": "grayscale",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": true,
+        "total_ms": 19.4,
+        "binarizers": {
+          "LocalAverage": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 6.7
+          },
+          "GlobalHistogram": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 5.6
+          },
+          "FixedThreshold": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 4.4
+          },
+          "BoolCast": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 2.7
+          }
+        },
+        "first_success_binarizer": "LocalAverage",
+        "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST0"
+      },
+      {
+        "variant": "clahe_8x8",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": true,
+        "total_ms": 18.7,
+        "binarizers": {
+          "LocalAverage": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 6.0
+          },
+          "GlobalHistogram": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 6.7
+          },
+          "FixedThreshold": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 3.5
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 2.5
+          }
+        },
+        "first_success_binarizer": "LocalAverage",
+        "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST0"
+      },
+      {
+        "variant": "clahe_4x4",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": true,
+        "total_ms": 18.7,
+        "binarizers": {
+          "LocalAverage": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 3.7
+          },
+          "GlobalHistogram": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 6.3
+          },
+          "FixedThreshold": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 4.3
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 4.4
+          }
+        },
+        "first_success_binarizer": "LocalAverage",
+        "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST0"
+      },
+      {
+        "variant": "clahe_otsu",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": true,
+        "total_ms": 17.7,
+        "binarizers": {
+          "LocalAverage": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 6.3
+          },
+          "GlobalHistogram": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 4.5
+          },
+          "FixedThreshold": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 2.6
+          },
+          "BoolCast": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 4.3
+          }
+        },
+        "first_success_binarizer": "LocalAverage",
+        "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST0"
+      },
+      {
+        "variant": "clahe4_otsu",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": true,
+        "total_ms": 19.3,
+        "binarizers": {
+          "LocalAverage": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 6.2
+          },
+          "GlobalHistogram": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 3.6
+          },
+          "FixedThreshold": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 4.4
+          },
+          "BoolCast": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 5.0
+          }
+        },
+        "first_success_binarizer": "LocalAverage",
+        "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST0"
+      },
+      {
+        "variant": "adaptive_mean",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": true,
+        "total_ms": 21.6,
+        "binarizers": {
+          "LocalAverage": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 6.4
+          },
+          "GlobalHistogram": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 5.8
+          },
+          "FixedThreshold": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 4.8
+          },
+          "BoolCast": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 4.5
+          }
+        },
+        "first_success_binarizer": "LocalAverage",
+        "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST0"
+      },
+      {
+        "variant": "adaptive_gauss",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 19.5,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 5.8
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 5.7
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 4.8
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 3.1
+          }
+        }
+      },
+      {
+        "variant": "sharpen_clahe_otsu",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": true,
+        "total_ms": 17.1,
+        "binarizers": {
+          "LocalAverage": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 4.8
+          },
+          "GlobalHistogram": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 5.1
+          },
+          "FixedThreshold": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 4.2
+          },
+          "BoolCast": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 3.0
+          }
+        },
+        "first_success_binarizer": "LocalAverage",
+        "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST0"
+      },
+      {
+        "variant": "inverted_otsu",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": true,
+        "total_ms": 15.7,
+        "binarizers": {
+          "LocalAverage": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 3.8
+          },
+          "GlobalHistogram": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 5.0
+          },
+          "FixedThreshold": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 3.7
+          },
+          "BoolCast": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 3.1
+          }
+        },
+        "first_success_binarizer": "LocalAverage",
+        "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST0"
+      },
+      {
+        "variant": "morph2",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": true,
+        "total_ms": 11.2,
+        "binarizers": {
+          "LocalAverage": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 3.2
+          },
+          "GlobalHistogram": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 3.0
+          },
+          "FixedThreshold": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 2.5
+          },
+          "BoolCast": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 2.5
+          }
+        },
+        "first_success_binarizer": "LocalAverage",
+        "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST0"
+      },
+      {
+        "variant": "denoise_otsu",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": true,
+        "total_ms": 12.6,
+        "binarizers": {
+          "LocalAverage": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 4.4
+          },
+          "GlobalHistogram": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 3.1
+          },
+          "FixedThreshold": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 2.5
+          },
+          "BoolCast": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 2.5
+          }
+        },
+        "first_success_binarizer": "LocalAverage",
+        "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST0"
+      },
+      {
+        "variant": "clahe_otsu_2x",
+        "shape": [
+          600,
+          600
+        ],
+        "any_success": true,
+        "total_ms": 55.5,
+        "binarizers": {
+          "LocalAverage": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 15.4
+          },
+          "GlobalHistogram": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 21.1
+          },
+          "FixedThreshold": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 10.4
+          },
+          "BoolCast": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 8.6
+          }
+        },
+        "first_success_binarizer": "LocalAverage",
+        "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST0"
+      },
+      {
+        "variant": "denoise_otsu_2x",
+        "shape": [
+          600,
+          600
+        ],
+        "any_success": true,
+        "total_ms": 48.1,
+        "binarizers": {
+          "LocalAverage": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 13.6
+          },
+          "GlobalHistogram": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 14.2
+          },
+          "FixedThreshold": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 11.0
+          },
+          "BoolCast": {
+            "success": true,
+            "text": "(01)08901234567890(17)270630(10)PCMTEST0",
+            "ms": 9.2
+          }
+        },
+        "first_success_binarizer": "LocalAverage",
+        "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST0"
+      }
+    ],
+    "successful_variants": 13
+  },
+  {
+    "name": "torn_label_moderate",
+    "shape": [
+      300,
+      300
+    ],
+    "quality": {
+      "mean_intensity": 204.5,
+      "contrast_std": 100.1,
+      "blur_laplacian": 5099.1,
+      "noise_score": 16.5,
+      "glare_fraction": 0.7827,
+      "bright_fraction": 0.7897,
+      "dark_fraction": 0.1915,
+      "local_variance_mean": 3155.4,
+      "is_blurry": false,
+      "is_noisy": true,
+      "has_glare": true
+    },
+    "localisation": {
+      "localised": false,
+      "method": "none"
+    },
+    "pipeline": {
+      "success": false,
+      "winning_stage": "-",
+      "variants_tried": 26,
+      "total_ms": 245.9
+    },
+    "variant_log": [
+      {
+        "variant": "original",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 14.0,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 5.0
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 3.4
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 2.8
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 2.8
+          }
+        }
+      },
+      {
+        "variant": "grayscale",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 19.1,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 4.4
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 6.1
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 5.4
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 3.1
+          }
+        }
+      },
+      {
+        "variant": "clahe_8x8",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 13.5,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 4.0
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 3.4
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 3.2
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 2.8
+          }
+        }
+      },
+      {
+        "variant": "clahe_4x4",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 15.7,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 7.2
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 3.4
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 2.8
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 2.1
+          }
+        }
+      },
+      {
+        "variant": "clahe_otsu",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 18.3,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 3.5
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 3.6
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 5.7
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 5.5
+          }
+        }
+      },
+      {
+        "variant": "clahe4_otsu",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 18.0,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 6.2
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 6.1
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 2.9
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 2.8
+          }
+        }
+      },
+      {
+        "variant": "adaptive_mean",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 16.3,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 4.2
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 3.6
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 3.0
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 5.4
+          }
+        }
+      },
+      {
+        "variant": "adaptive_gauss",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 20.8,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 7.2
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 5.1
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 3.4
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 5.0
+          }
+        }
+      },
+      {
+        "variant": "sharpen_clahe_otsu",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 16.4,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 5.2
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 4.4
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 3.2
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 3.4
+          }
+        }
+      },
+      {
+        "variant": "inverted_otsu",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 13.7,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 4.1
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 3.6
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 3.5
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 2.6
+          }
+        }
+      },
+      {
+        "variant": "morph2",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 13.7,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 4.3
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 3.8
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 2.8
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 2.8
+          }
+        }
+      },
+      {
+        "variant": "denoise_otsu",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 20.3,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 3.6
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 5.3
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 7.0
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 4.3
+          }
+        }
+      },
+      {
+        "variant": "clahe_otsu_2x",
+        "shape": [
+          600,
+          600
+        ],
+        "any_success": false,
+        "total_ms": 68.6,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 25.8
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 19.3
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 13.2
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 10.3
+          }
+        }
+      },
+      {
+        "variant": "denoise_otsu_2x",
+        "shape": [
+          600,
+          600
+        ],
+        "any_success": false,
+        "total_ms": 75.4,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 24.6
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 18.5
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 20.6
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 11.5
+          }
+        }
+      }
+    ],
+    "successful_variants": 0
+  },
+  {
+    "name": "torn_label_severe",
+    "shape": [
+      300,
+      300
+    ],
+    "quality": {
+      "mean_intensity": 223.1,
+      "contrast_std": 84.4,
+      "blur_laplacian": 5085.0,
+      "noise_score": 16.2,
+      "glare_fraction": 0.8748,
+      "bright_fraction": 0.8748,
+      "dark_fraction": 0.1252,
+      "local_variance_mean": 2423.3,
+      "is_blurry": false,
+      "is_noisy": true,
+      "has_glare": true
+    },
+    "localisation": {
+      "localised": true,
+      "method": "hough_lines",
+      "warped_shape": [
+        90,
+        30
+      ]
+    },
+    "pipeline": {
+      "success": false,
+      "winning_stage": "-",
+      "variants_tried": 28,
+      "total_ms": 312.5
+    },
+    "variant_log": [
+      {
+        "variant": "original",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 12.5,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 3.5
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 3.8
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 2.6
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 2.6
+          }
+        }
+      },
+      {
+        "variant": "grayscale",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 11.7,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 3.2
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 2.9
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 2.7
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 2.9
+          }
+        }
+      },
+      {
+        "variant": "clahe_8x8",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 11.4,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 3.5
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 3.0
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 2.4
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 2.4
+          }
+        }
+      },
+      {
+        "variant": "clahe_4x4",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 11.4,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 3.7
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 3.1
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 2.4
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 2.1
+          }
+        }
+      },
+      {
+        "variant": "clahe_otsu",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 11.5,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 3.1
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 2.9
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 2.9
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 2.6
+          }
+        }
+      },
+      {
+        "variant": "clahe4_otsu",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 10.8,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 3.1
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 2.9
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 2.3
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 2.4
+          }
+        }
+      },
+      {
+        "variant": "adaptive_mean",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 12.2,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 4.2
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 3.1
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 2.4
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 2.4
+          }
+        }
+      },
+      {
+        "variant": "adaptive_gauss",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 12.5,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 3.3
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 3.6
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 2.9
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 2.6
+          }
+        }
+      },
+      {
+        "variant": "sharpen_clahe_otsu",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 15.7,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 7.8
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 3.3
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 2.5
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 2.1
+          }
+        }
+      },
+      {
+        "variant": "inverted_otsu",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 9.5,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 2.4
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 2.4
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 2.3
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 2.4
+          }
+        }
+      },
+      {
+        "variant": "morph2",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 12.5,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 4.7
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 3.0
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 2.4
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 2.4
+          }
+        }
+      },
+      {
+        "variant": "denoise_otsu",
+        "shape": [
+          300,
+          300
+        ],
+        "any_success": false,
+        "total_ms": 13.0,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 3.3
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 3.9
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 3.2
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 2.6
+          }
+        }
+      },
+      {
+        "variant": "perspective_hough",
+        "shape": [
+          1200,
+          400
+        ],
+        "any_success": false,
+        "total_ms": 54.9,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 15.7
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 16.7
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 11.6
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 10.7
+          }
+        }
+      },
+      {
+        "variant": "perspective_hough_otsu",
+        "shape": [
+          1200,
+          400
+        ],
+        "any_success": false,
+        "total_ms": 58.8,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 14.9
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 19.3
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 13.2
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 11.3
+          }
+        }
+      },
+      {
+        "variant": "clahe_otsu_2x",
+        "shape": [
+          600,
+          600
+        ],
+        "any_success": false,
+        "total_ms": 53.3,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 12.6
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 16.7
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 11.8
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 12.1
+          }
+        }
+      },
+      {
+        "variant": "denoise_otsu_2x",
+        "shape": [
+          600,
+          600
+        ],
+        "any_success": false,
+        "total_ms": 53.4,
+        "binarizers": {
+          "LocalAverage": {
+            "success": false,
+            "text": null,
+            "ms": 16.9
+          },
+          "GlobalHistogram": {
+            "success": false,
+            "text": null,
+            "ms": 12.9
+          },
+          "FixedThreshold": {
+            "success": false,
+            "text": null,
+            "ms": 14.2
+          },
+          "BoolCast": {
+            "success": false,
+            "text": null,
+            "ms": 9.3
+          }
+        }
+      }
+    ],
+    "successful_variants": 0
+  }
+]
