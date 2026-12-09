@@ -13,6 +13,23 @@ export interface GS1ParseResult {
   raw: string;
   isValid: boolean;
   errors: string[];
+  gtinCheckFailed?: boolean;    // set when (01) was present but check digit invalid
+}
+
+/**
+ * Validate a GTIN-14 using the standard GS1 Modulo-10 check digit.
+ * Weights from the left: 3,1,3,1,… (13 data digits), check = (10 - sum mod 10) mod 10.
+ * Returns false for anything that is not 14 digits or fails the check.
+ */
+export function validateGTINCheckDigit(gtin: string): boolean {
+  if (!/^\d{14}$/.test(gtin)) return false;
+  const digits = gtin.split('').map(Number);
+  let sum = 0;
+  for (let i = 0; i < 13; i++) {
+    sum += digits[i] * (i % 2 === 0 ? 3 : 1);
+  }
+  const expected = (10 - (sum % 10)) % 10;
+  return digits[13] === expected;
 }
 
 // Fixed-length AIs (AI -> length of value excluding AI digits)
@@ -188,7 +205,12 @@ function processAI(ai: string, value: string, result: GS1ParseResult): void {
   switch (ai) {
     case '01':
       if (/^\d{14}$/.test(value)) {
-        result.gtin = value;
+        if (validateGTINCheckDigit(value)) {
+          result.gtin = value;
+        } else {
+          result.gtinCheckFailed = true;
+          result.errors.push(`Invalid GTIN check digit: "${value}" (expected GS1 Modulo-10 check)`);
+        }
       } else {
         result.errors.push(`Invalid GTIN format: "${value}" (expected 14 digits)`);
       }
@@ -257,6 +279,9 @@ export function parseGS1Date(yymmdd: string): Date | null {
 }
 
 function validateResult(result: GS1ParseResult): boolean {
+  // A GTIN with a failed check digit makes the whole scan invalid —
+  // we must never perform a medicine lookup with an unverified GTIN.
+  if (result.gtinCheckFailed) return false;
   // A valid scan must have at least a GTIN or batch number
   return !!(result.gtin || result.batchNumber);
 }

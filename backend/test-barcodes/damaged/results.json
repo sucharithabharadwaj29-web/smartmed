@@ -146,7 +146,7 @@
       "success": true,
       "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST01",
       "winning_stage": "original",
-      "time_ms": 8.6,
+      "time_ms": 3.5,
       "flag": "",
       "variants_tried": 1
     },
@@ -159,7 +159,7 @@
       "success": true,
       "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST01",
       "winning_stage": "original",
-      "time_ms": 8.9,
+      "time_ms": 4.5,
       "flag": "<BETTER>",
       "variants_tried": 1
     },
@@ -172,7 +172,7 @@
       "success": true,
       "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST01",
       "winning_stage": "original",
-      "time_ms": 10.4,
+      "time_ms": 4.4,
       "flag": "",
       "variants_tried": 1
     },
@@ -185,7 +185,7 @@
       "success": true,
       "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST01",
       "winning_stage": "clahe_otsu",
-      "time_ms": 592.6,
+      "time_ms": 303.2,
       "flag": "<BETTER>",
       "variants_tried": 14
     },
@@ -198,7 +198,7 @@
       "success": true,
       "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST01",
       "winning_stage": "original",
-      "time_ms": 5.8,
+      "time_ms": 3.0,
       "flag": "",
       "variants_tried": 1
     },
@@ -211,7 +211,7 @@
       "success": true,
       "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST01",
       "winning_stage": "original",
-      "time_ms": 9.4,
+      "time_ms": 3.5,
       "flag": "",
       "variants_tried": 1
     },
@@ -224,7 +224,7 @@
       "success": true,
       "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST01",
       "winning_stage": "original",
-      "time_ms": 9.9,
+      "time_ms": 3.5,
       "flag": "",
       "variants_tried": 1
     },
@@ -237,7 +237,7 @@
       "success": true,
       "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST01",
       "winning_stage": "clahe_otsu",
-      "time_ms": 370.7,
+      "time_ms": 170.0,
       "flag": "",
       "variants_tried": 14
     },
@@ -250,7 +250,7 @@
       "success": false,
       "decoded_text": "",
       "winning_stage": "-",
-      "time_ms": 504.3,
+      "time_ms": 228.0,
       "flag": "",
       "variants_tried": 26
     },
@@ -263,7 +263,7 @@
       "success": false,
       "decoded_text": "",
       "winning_stage": "-",
-      "time_ms": 418.9,
+      "time_ms": 196.1,
       "flag": "",
       "variants_tried": 26
     },
@@ -276,7 +276,7 @@
       "success": true,
       "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST01",
       "winning_stage": "original",
-      "time_ms": 5.8,
+      "time_ms": 3.1,
       "flag": "",
       "variants_tried": 1
     },
@@ -289,7 +289,7 @@
       "success": false,
       "decoded_text": "",
       "winning_stage": "-",
-      "time_ms": 489.6,
+      "time_ms": 194.5,
       "flag": "",
       "variants_tried": 26
     },
@@ -302,7 +302,7 @@
       "success": true,
       "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST01",
       "winning_stage": "original",
-      "time_ms": 8.8,
+      "time_ms": 4.7,
       "flag": "",
       "variants_tried": 1
     },
@@ -315,7 +315,7 @@
       "success": true,
       "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST01",
       "winning_stage": "original",
-      "time_ms": 9.0,
+      "time_ms": 4.1,
       "flag": "",
       "variants_tried": 1
     },
@@ -328,7 +328,7 @@
       "success": true,
       "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST01",
       "winning_stage": "original",
-      "time_ms": 18.5,
+      "time_ms": 11.2,
       "flag": "",
       "variants_tried": 1
     },
@@ -341,7 +341,7 @@
       "success": true,
       "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST01",
       "winning_stage": "original",
-      "time_ms": 9.2,
+      "time_ms": 4.6,
       "flag": "",
       "variants_tried": 1
     },
@@ -354,7 +354,7 @@
       "success": true,
       "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST01",
       "winning_stage": "original",
-      "time_ms": 7.8,
+      "time_ms": 3.1,
       "flag": "",
       "variants_tried": 1
     },
@@ -367,7 +367,7 @@
       "success": true,
       "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST01",
       "winning_stage": "original",
-      "time_ms": 9.1,
+      "time_ms": 2.7,
       "flag": "",
       "variants_tried": 1
     },
@@ -380,7 +380,7 @@
       "success": true,
       "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST01",
       "winning_stage": "original",
-      "time_ms": 7.8,
+      "time_ms": 3.1,
       "flag": "",
       "variants_tried": 1
     },
@@ -393,7 +393,7 @@
       "success": true,
       "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST01",
       "winning_stage": "original",
-      "time_ms": 9.1,
+      "time_ms": 3.8,
       "flag": "",
       "variants_tried": 1
     },
@@ -406,7 +406,7 @@
       "success": true,
       "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST01",
       "winning_stage": "original",
-      "time_ms": 8.4,
+      "time_ms": 3.2,
       "flag": "",
       "variants_tried": 1
     },
@@ -419,7 +419,7 @@
       "success": true,
       "decoded_text": "(01)08901234567890(17)270630(10)PCMTEST01",
       "winning_stage": "original",
-      "time_ms": 8.2,
+      "time_ms": 3.6,
       "flag": "",
       "variants_tried": 1
     },
@@ -432,7 +432,7 @@
       "success": true,
       "decoded_text": "(01)08901234567906(17)270930(10)METTEST02",
       "winning_stage": "original",
-      "time_ms": 9.7,
+      "time_ms": 3.0,
       "flag": "",
       "variants_tried": 1
     },
@@ -445,7 +445,7 @@
       "success": true,
       "decoded_text": "(01)08901234567906(17)270930(10)METTEST02",
       "winning_stage": "original",
-      "time_ms": 9.1,
+      "time_ms": 3.4,
       "flag": "<BETTER>",
       "variants_tried": 1
     },
@@ -458,7 +458,7 @@
       "success": true,
       "decoded_text": "(01)08901234567906(17)270930(10)METTEST02",
       "winning_stage": "original",
-      "time_ms": 11.1,
+      "time_ms": 4.2,
       "flag": "",
       "variants_tried": 1
     },
@@ -471,7 +471,7 @@
       "success": true,
       "decoded_text": "(01)08901234567906(17)270930(10)METTEST02",
       "winning_stage": "clahe_otsu",
-      "time_ms": 599.7,
+      "time_ms": 273.3,
       "flag": "<BETTER>",
       "variants_tried": 14
     },
@@ -484,7 +484,7 @@
       "success": true,
       "decoded_text": "(01)08901234567906(17)270930(10)METTEST02",
       "winning_stage": "original",
-      "time_ms": 8.2,
+      "time_ms": 3.7,
       "flag": "",
       "variants_tried": 1
     },
@@ -497,7 +497,7 @@
       "success": true,
       "decoded_text": "(01)08901234567906(17)270930(10)METTEST02",
       "winning_stage": "original",
-      "time_ms": 7.9,
+      "time_ms": 5.5,
       "flag": "",
       "variants_tried": 1
     },
@@ -510,7 +510,7 @@
       "success": true,
       "decoded_text": "(01)08901234567906(17)270930(10)METTEST02",
       "winning_stage": "original",
-      "time_ms": 7.7,
+      "time_ms": 4.2,
       "flag": "",
       "variants_tried": 1
     },
@@ -523,7 +523,7 @@
       "success": true,
       "decoded_text": "(01)08901234567906(17)270930(10)METTEST02",
       "winning_stage": "clahe_otsu",
-      "time_ms": 294.1,
+      "time_ms": 151.9,
       "flag": "",
       "variants_tried": 14
     },
@@ -536,7 +536,7 @@
       "success": false,
       "decoded_text": "",
       "winning_stage": "-",
-      "time_ms": 444.7,
+      "time_ms": 221.2,
       "flag": "",
       "variants_tried": 28
     },
@@ -549,7 +549,7 @@
       "success": false,
       "decoded_text": "",
       "winning_stage": "-",
-      "time_ms": 423.5,
+      "time_ms": 184.7,
       "flag": "",
       "variants_tried": 26
     },
@@ -562,7 +562,7 @@
       "success": true,
       "decoded_text": "(01)08901234567906(17)270930(10)METTEST02",
       "winning_stage": "original",
-      "time_ms": 6.1,
+      "time_ms": 2.7,
       "flag": "",
       "variants_tried": 1
     },
@@ -575,7 +575,7 @@
       "success": false,
       "decoded_text": "",
       "winning_stage": "-",
-      "time_ms": 474.7,
+      "time_ms": 201.8,
       "flag": "",
       "variants_tried": 28
     },
@@ -588,7 +588,7 @@
       "success": true,
       "decoded_text": "(01)08901234567906(17)270930(10)METTEST02",
       "winning_stage": "original",
-      "time_ms": 6.9,
+      "time_ms": 4.3,
       "flag": "",
       "variants_tried": 1
     },
@@ -601,7 +601,7 @@
       "success": true,
       "decoded_text": "(01)08901234567906(17)270930(10)METTEST02",
       "winning_stage": "original",
-      "time_ms": 8.4,
+      "time_ms": 4.0,
       "flag": "",
       "variants_tried": 1
     },
@@ -614,7 +614,7 @@
       "success": true,
       "decoded_text": "(01)08901234567906(17)270930(10)METTEST02",
       "winning_stage": "original",
-      "time_ms": 13.9,
+      "time_ms": 7.6,
       "flag": "",
       "variants_tried": 1
     },
@@ -627,7 +627,7 @@
       "success": true,
       "decoded_text": "(01)08901234567906(17)270930(10)METTEST02",
       "winning_stage": "original",
-      "time_ms": 6.3,
+      "time_ms": 3.6,
       "flag": "",
       "variants_tried": 1
     },
@@ -640,7 +640,7 @@
       "success": true,
       "decoded_text": "(01)08901234567906(17)270930(10)METTEST02",
       "winning_stage": "original",
-      "time_ms": 7.2,
+      "time_ms": 3.1,
       "flag": "",
       "variants_tried": 1
     },
@@ -653,7 +653,7 @@
       "success": true,
       "decoded_text": "(01)08901234567906(17)270930(10)METTEST02",
       "winning_stage": "original",
-      "time_ms": 6.9,
+      "time_ms": 3.1,
       "flag": "",
       "variants_tried": 1
     },
@@ -666,7 +666,7 @@
       "success": true,
       "decoded_text": "(01)08901234567906(17)270930(10)METTEST02",
       "winning_stage": "original",
-      "time_ms": 8.3,
+      "time_ms": 3.5,
       "flag": "",
       "variants_tried": 1
     },
@@ -679,7 +679,7 @@
       "success": true,
       "decoded_text": "(01)08901234567906(17)270930(10)METTEST02",
       "winning_stage": "original",
-      "time_ms": 8.8,
+      "time_ms": 3.6,
       "flag": "",
       "variants_tried": 1
     },
@@ -692,7 +692,7 @@
       "success": true,
       "decoded_text": "(01)08901234567906(17)270930(10)METTEST02",
       "winning_stage": "original",
-      "time_ms": 6.9,
+      "time_ms": 2.9,
       "flag": "",
       "variants_tried": 1
     },
@@ -705,7 +705,7 @@
       "success": true,
       "decoded_text": "(01)08901234567906(17)270930(10)METTEST02",
       "winning_stage": "original",
-      "time_ms": 7.8,
+      "time_ms": 3.3,
       "flag": "",
       "variants_tried": 1
     },
@@ -718,7 +718,7 @@
       "success": true,
       "decoded_text": "(01)08901234567913(17)271231(10)AMCTEST03",
       "winning_stage": "original",
-      "time_ms": 7.0,
+      "time_ms": 3.2,
       "flag": "",
       "variants_tried": 1
     },
@@ -731,7 +731,7 @@
       "success": true,
       "decoded_text": "(01)08901234567913(17)271231(10)AMCTEST03",
       "winning_stage": "original",
-      "time_ms": 8.2,
+      "time_ms": 4.1,
       "flag": "<BETTER>",
       "variants_tried": 1
     },
@@ -744,7 +744,7 @@
       "success": true,
       "decoded_text": "(01)08901234567913(17)271231(10)AMCTEST03",
       "winning_stage": "original",
-      "time_ms": 8.0,
+      "time_ms": 4.1,
       "flag": "",
       "variants_tried": 1
     },
@@ -757,7 +757,7 @@
       "success": true,
       "decoded_text": "(01)08901234567913(17)271231(10)AMCTEST03",
       "winning_stage": "clahe_otsu",
-      "time_ms": 523.7,
+      "time_ms": 241.0,
       "flag": "<BETTER>",
       "variants_tried": 14
     },
@@ -770,7 +770,7 @@
       "success": true,
       "decoded_text": "(01)08901234567913(17)271231(10)AMCTEST03",
       "winning_stage": "original",
-      "time_ms": 7.1,
+      "time_ms": 3.9,
       "flag": "",
       "variants_tried": 1
     },
@@ -783,7 +783,7 @@
       "success": true,
       "decoded_text": "(01)08901234567913(17)271231(10)AMCTEST03",
       "winning_stage": "original",
-      "time_ms": 8.2,
+      "time_ms": 3.2,
       "flag": "",
       "variants_tried": 1
     },
@@ -796,7 +796,7 @@
       "success": true,
       "decoded_text": "(01)08901234567913(17)271231(10)AMCTEST03",
       "winning_stage": "original",
-      "time_ms": 7.7,
+      "time_ms": 3.2,
       "flag": "",
       "variants_tried": 1
     },
@@ -809,7 +809,7 @@
       "success": true,
       "decoded_text": "(01)08901234567913(17)271231(10)AMCTEST03",
       "winning_stage": "clahe_otsu",
-      "time_ms": 305.7,
+      "time_ms": 130.8,
       "flag": "",
       "variants_tried": 14
     },
@@ -822,7 +822,7 @@
       "success": false,
       "decoded_text": "",
       "winning_stage": "-",
-      "time_ms": 470.2,
+      "time_ms": 184.6,
       "flag": "",
       "variants_tried": 26
     },
@@ -835,7 +835,7 @@
       "success": false,
       "decoded_text": "",
       "winning_stage": "-",
-      "time_ms": 426.5,
+      "time_ms": 183.9,
       "flag": "",
       "variants_tried": 26
     },
@@ -848,7 +848,7 @@
       "success": true,
       "decoded_text": "(01)08901234567913(17)271231(10)AMCTEST03",
       "winning_stage": "original",
-      "time_ms": 8.0,
+      "time_ms": 2.8,
       "flag": "",
       "variants_tried": 1
     },
@@ -861,7 +861,7 @@
       "success": false,
       "decoded_text": "",
       "winning_stage": "-",
-      "time_ms": 385.9,
+      "time_ms": 200.3,
       "flag": "",
       "variants_tried": 26
     },
@@ -874,7 +874,7 @@
       "success": true,
       "decoded_text": "(01)08901234567913(17)271231(10)AMCTEST03",
       "winning_stage": "original",
-      "time_ms": 9.7,
+      "time_ms": 3.3,
       "flag": "",
       "variants_tried": 1
     },
@@ -887,7 +887,7 @@
       "success": true,
       "decoded_text": "(01)08901234567913(17)271231(10)AMCTEST03",
       "winning_stage": "original",
-      "time_ms": 9.2,
+      "time_ms": 3.4,
       "flag": "",
       "variants_tried": 1
     },
@@ -900,7 +900,7 @@
       "success": true,
       "decoded_text": "(01)08901234567913(17)271231(10)AMCTEST03",
       "winning_stage": "original",
-      "time_ms": 19.0,
+      "time_ms": 7.0,
       "flag": "",
       "variants_tried": 1
     },
@@ -913,7 +913,7 @@
       "success": true,
       "decoded_text": "(01)08901234567913(17)271231(10)AMCTEST03",
       "winning_stage": "original",
-      "time_ms": 8.2,
+      "time_ms": 3.3,
       "flag": "",
       "variants_tried": 1
     },
@@ -926,7 +926,7 @@
       "success": true,
       "decoded_text": "(01)08901234567913(17)271231(10)AMCTEST03",
       "winning_stage": "original",
-      "time_ms": 7.2,
+      "time_ms": 3.4,
       "flag": "",
       "variants_tried": 1
     },
@@ -939,7 +939,7 @@
       "success": true,
       "decoded_text": "(01)08901234567913(17)271231(10)AMCTEST03",
       "winning_stage": "original",
-      "time_ms": 9.1,
+      "time_ms": 3.1,
       "flag": "",
       "variants_tried": 1
     },
@@ -952,7 +952,7 @@
       "success": true,
       "decoded_text": "(01)08901234567913(17)271231(10)AMCTEST03",
       "winning_stage": "original",
-      "time_ms": 7.9,
+      "time_ms": 3.3,
       "flag": "",
       "variants_tried": 1
     },
@@ -965,7 +965,7 @@
       "success": true,
       "decoded_text": "(01)08901234567913(17)271231(10)AMCTEST03",
       "winning_stage": "original",
-      "time_ms": 9.2,
+      "time_ms": 3.6,
       "flag": "",
       "variants_tried": 1
     },
@@ -978,7 +978,7 @@
       "success": true,
       "decoded_text": "(01)08901234567913(17)271231(10)AMCTEST03",
       "winning_stage": "original",
-      "time_ms": 7.7,
+      "time_ms": 3.3,
       "flag": "",
       "variants_tried": 1
     },
@@ -991,7 +991,7 @@
       "success": true,
       "decoded_text": "(01)08901234567913(17)271231(10)AMCTEST03",
       "winning_stage": "original",
-      "time_ms": 6.2,
+      "time_ms": 3.2,
       "flag": "",
       "variants_tried": 1
     },
@@ -1004,7 +1004,7 @@
       "success": true,
       "decoded_text": "(01)08901234567920(17)270331(10)CTZTEST04",
       "winning_stage": "original",
-      "time_ms": 7.2,
+      "time_ms": 3.0,
       "flag": "",
       "variants_tried": 1
     },
@@ -1017,7 +1017,7 @@
       "success": true,
       "decoded_text": "(01)08901234567920(17)270331(10)CTZTEST04",
       "winning_stage": "original",
-      "time_ms": 6.2,
+      "time_ms": 3.9,
       "flag": "<BETTER>",
       "variants_tried": 1
     },
@@ -1030,7 +1030,7 @@
       "success": true,
       "decoded_text": "(01)08901234567920(17)270331(10)CTZTEST04",
       "winning_stage": "original",
-      "time_ms": 7.8,
+      "time_ms": 3.9,
       "flag": "",
       "variants_tried": 1
     },
@@ -1043,7 +1043,7 @@
       "success": true,
       "decoded_text": "(01)08901234567920(17)270331(10)CTZTEST04",
       "winning_stage": "clahe_otsu",
-      "time_ms": 496.0,
+      "time_ms": 269.6,
       "flag": "<BETTER>",
       "variants_tried": 14
     },
@@ -1056,7 +1056,7 @@
       "success": true,
       "decoded_text": "(01)08901234567920(17)270331(10)CTZTEST04",
       "winning_stage": "original",
-      "time_ms": 5.8,
+      "time_ms": 3.2,
       "flag": "",
       "variants_tried": 1
     },
@@ -1069,7 +1069,7 @@
       "success": true,
       "decoded_text": "(01)08901234567920(17)270331(10)CTZTEST04",
       "winning_stage": "original",
-      "time_ms": 6.9,
+      "time_ms": 3.9,
       "flag": "",
       "variants_tried": 1
     },
@@ -1082,7 +1082,7 @@
       "success": true,
       "decoded_text": "(01)08901234567920(17)270331(10)CTZTEST04",
       "winning_stage": "original",
-      "time_ms": 7.0,
+      "time_ms": 3.9,
       "flag": "",
       "variants_tried": 1
     },
@@ -1095,7 +1095,7 @@
       "success": true,
       "decoded_text": "(01)08901234567920(17)270331(10)CTZTEST04",
       "winning_stage": "clahe_otsu",
-      "time_ms": 305.8,
+      "time_ms": 160.5,
       "flag": "",
       "variants_tried": 14
     },
@@ -1108,7 +1108,7 @@
       "success": false,
       "decoded_text": "",
       "winning_stage": "-",
-      "time_ms": 523.1,
+      "time_ms": 219.1,
       "flag": "",
       "variants_tried": 26
     },
@@ -1121,7 +1121,7 @@
       "success": false,
       "decoded_text": "",
       "winning_stage": "-",
-      "time_ms": 422.4,
+      "time_ms": 211.2,
       "flag": "",
       "variants_tried": 26
     },
@@ -1134,7 +1134,7 @@
       "success": true,
       "decoded_text": "(01)08901234567920(17)270331(10)CTZTEST04",
       "winning_stage": "original",
-      "time_ms": 8.8,
+      "time_ms": 3.5,
       "flag": "",
       "variants_tried": 1
     },
@@ -1147,7 +1147,7 @@
       "success": false,
       "decoded_text": "",
       "winning_stage": "-",
-      "time_ms": 402.7,
+      "time_ms": 226.4,
       "flag": "",
       "variants_tried": 26
     },
@@ -1160,7 +1160,7 @@
       "success": true,
       "decoded_text": "(01)08901234567920(17)270331(10)CTZTEST04",
       "winning_stage": "original",
-      "time_ms": 7.6,
+      "time_ms": 5.1,
       "flag": "",
       "variants_tried": 1
     },
@@ -1173,7 +1173,7 @@
       "success": true,
       "decoded_text": "(01)08901234567920(17)270331(10)CTZTEST04",
       "winning_stage": "original",
-      "time_ms": 9.1,
+      "time_ms": 4.0,
       "flag": "",
       "variants_tried": 1
     },
@@ -1186,7 +1186,7 @@
       "success": true,
       "decoded_text": "(01)08901234567920(17)270331(10)CTZTEST04",
       "winning_stage": "original",
-      "time_ms": 19.1,
+      "time_ms": 9.0,
       "flag": "",
       "variants_tried": 1
     },
@@ -1199,7 +1199,7 @@
       "success": true,
       "decoded_text": "(01)08901234567920(17)270331(10)CTZTEST04",
       "winning_stage": "original",
-      "time_ms": 8.5,
+      "time_ms": 4.2,
       "flag": "",
       "variants_tried": 1
     },
@@ -1212,7 +1212,7 @@
       "success": true,
       "decoded_text": "(01)08901234567920(17)270331(10)CTZTEST04",
       "winning_stage": "original",
-      "time_ms": 7.4,
+      "time_ms": 3.4,
       "flag": "",
       "variants_tried": 1
     },
@@ -1225,7 +1225,7 @@
       "success": true,
       "decoded_text": "(01)08901234567920(17)270331(10)CTZTEST04",
       "winning_stage": "original",
-      "time_ms": 7.3,
+      "time_ms": 2.9,
       "flag": "",
       "variants_tried": 1
     },
@@ -1238,7 +1238,7 @@
       "success": true,
       "decoded_text": "(01)08901234567920(17)270331(10)CTZTEST04",
       "winning_stage": "original",
-      "time_ms": 8.1,
+      "time_ms": 3.5,
       "flag": "",
       "variants_tried": 1
     },
@@ -1251,7 +1251,7 @@
       "success": true,
       "decoded_text": "(01)08901234567920(17)270331(10)CTZTEST04",
       "winning_stage": "original",
-      "time_ms": 8.5,
+      "time_ms": 4.5,
       "flag": "",
       "variants_tried": 1
     },
@@ -1264,7 +1264,7 @@
       "success": true,
       "decoded_text": "(01)08901234567920(17)270331(10)CTZTEST04",
       "winning_stage": "original",
-      "time_ms": 7.2,
+      "time_ms": 3.2,
       "flag": "",
       "variants_tried": 1
     },
@@ -1277,7 +1277,7 @@
       "success": true,
       "decoded_text": "(01)08901234567920(17)270331(10)CTZTEST04",
       "winning_stage": "original",
-      "time_ms": 6.1,
+      "time_ms": 3.7,
       "flag": "",
       "variants_tried": 1
     },
@@ -1290,7 +1290,7 @@
       "success": true,
       "decoded_text": "(01)08901234567937(17)251231(10)ASPTEST05",
       "winning_stage": "original",
-      "time_ms": 6.4,
+      "time_ms": 3.8,
       "flag": "",
       "variants_tried": 1
     },
@@ -1303,7 +1303,7 @@
       "success": true,
       "decoded_text": "(01)08901234567937(17)251231(10)ASPTEST05",
       "winning_stage": "original",
-      "time_ms": 6.2,
+      "time_ms": 3.7,
       "flag": "<BETTER>",
       "variants_tried": 1
     },
@@ -1316,7 +1316,7 @@
       "success": true,
       "decoded_text": "(01)08901234567937(17)251231(10)ASPTEST05",
       "winning_stage": "original",
-      "time_ms": 7.9,
+      "time_ms": 4.7,
       "flag": "",
       "variants_tried": 1
     },
@@ -1329,7 +1329,7 @@
       "success": true,
       "decoded_text": "(01)08901234567937(17)251231(10)ASPTEST05",
       "winning_stage": "grayscale_rot270",
-      "time_ms": 365.9,
+      "time_ms": 217.1,
       "flag": "<BETTER>",
       "variants_tried": 8
     },
@@ -1342,7 +1342,7 @@
       "success": true,
       "decoded_text": "(01)08901234567937(17)251231(10)ASPTEST05",
       "winning_stage": "original",
-      "time_ms": 9.0,
+      "time_ms": 4.3,
       "flag": "",
       "variants_tried": 1
     },
@@ -1355,7 +1355,7 @@
       "success": true,
       "decoded_text": "(01)08901234567937(17)251231(10)ASPTEST05",
       "winning_stage": "original",
-      "time_ms": 13.8,
+      "time_ms": 5.0,
       "flag": "",
       "variants_tried": 1
     },
@@ -1368,7 +1368,7 @@
       "success": true,
       "decoded_text": "(01)08901234567937(17)251231(10)ASPTEST05",
       "winning_stage": "original",
-      "time_ms": 13.6,
+      "time_ms": 4.8,
       "flag": "",
       "variants_tried": 1
     },
@@ -1381,7 +1381,7 @@
       "success": true,
       "decoded_text": "(01)08901234567937(17)251231(10)ASPTEST05",
       "winning_stage": "clahe_otsu",
-      "time_ms": 433.2,
+      "time_ms": 202.0,
       "flag": "",
       "variants_tried": 14
     },
@@ -1394,7 +1394,7 @@
       "success": false,
       "decoded_text": "",
       "winning_stage": "-",
-      "time_ms": 422.3,
+      "time_ms": 327.4,
       "flag": "",
       "variants_tried": 26
     },
@@ -1407,7 +1407,7 @@
       "success": false,
       "decoded_text": "",
       "winning_stage": "-",
-      "time_ms": 409.5,
+      "time_ms": 299.3,
       "flag": "",
       "variants_tried": 26
     },
@@ -1420,7 +1420,7 @@
       "success": true,
       "decoded_text": "(01)08901234567937(17)251231(10)ASPTEST05",
       "winning_stage": "original",
-      "time_ms": 6.4,
+      "time_ms": 3.1,
       "flag": "",
       "variants_tried": 1
     },
@@ -1433,7 +1433,7 @@
       "success": false,
       "decoded_text": "",
       "winning_stage": "-",
-      "time_ms": 476.3,
+      "time_ms": 338.4,
       "flag": "",
       "variants_tried": 26
     },
@@ -1446,7 +1446,7 @@
       "success": true,
       "decoded_text": "(01)08901234567937(17)251231(10)ASPTEST05",
       "winning_stage": "original",
-      "time_ms": 8.7,
+      "time_ms": 5.7,
       "flag": "",
       "variants_tried": 1
     },
@@ -1459,7 +1459,7 @@
       "success": true,
       "decoded_text": "(01)08901234567937(17)251231(10)ASPTEST05",
       "winning_stage": "original",
-      "time_ms": 10.0,
+      "time_ms": 6.1,
       "flag": "",
       "variants_tried": 1
     },
@@ -1472,7 +1472,7 @@
       "success": true,
       "decoded_text": "(01)08901234567937(17)251231(10)ASPTEST05",
       "winning_stage": "original",
-      "time_ms": 18.2,
+      "time_ms": 11.8,
       "flag": "",
       "variants_tried": 1
     },
@@ -1485,7 +1485,7 @@
       "success": true,
       "decoded_text": "(01)08901234567937(17)251231(10)ASPTEST05",
       "winning_stage": "original",
-      "time_ms": 7.9,
+      "time_ms": 5.4,
       "flag": "",
       "variants_tried": 1
     },
@@ -1498,7 +1498,7 @@
       "success": true,
       "decoded_text": "(01)08901234567937(17)251231(10)ASPTEST05",
       "winning_stage": "original",
-      "time_ms": 37.9,
+      "time_ms": 4.9,
       "flag": "",
       "variants_tried": 1
     },
@@ -1511,7 +1511,7 @@
       "success": true,
       "decoded_text": "(01)08901234567937(17)251231(10)ASPTEST05",
       "winning_stage": "original",
-      "time_ms": 7.3,
+      "time_ms": 5.6,
       "flag": "",
       "variants_tried": 1
     },
@@ -1524,7 +1524,7 @@
       "success": true,
       "decoded_text": "(01)08901234567937(17)251231(10)ASPTEST05",
       "winning_stage": "original",
-      "time_ms": 10.8,
+      "time_ms": 7.4,
       "flag": "",
       "variants_tried": 1
     },
@@ -1537,7 +1537,7 @@
       "success": true,
       "decoded_text": "(01)08901234567937(17)251231(10)ASPTEST05",
       "winning_stage": "original",
-      "time_ms": 8.6,
+      "time_ms": 8.8,
       "flag": "",
       "variants_tried": 1
     },
@@ -1550,7 +1550,7 @@
       "success": true,
       "decoded_text": "(01)08901234567937(17)251231(10)ASPTEST05",
       "winning_stage": "original",
-      "time_ms": 5.4,
+      "time_ms": 5.3,
       "flag": "",
       "variants_tried": 1
     },
@@ -1563,7 +1563,7 @@
       "success": true,
       "decoded_text": "(01)08901234567937(17)251231(10)ASPTEST05",
       "winning_stage": "original",
-      "time_ms": 6.3,
+      "time_ms": 7.4,
       "flag": "",
       "variants_tried": 1
     },
@@ -1576,7 +1576,7 @@
       "success": true,
       "decoded_text": "(01)08901234567944(17)261220(10)AMLTEST06",
       "winning_stage": "original",
-      "time_ms": 5.3,
+      "time_ms": 8.0,
       "flag": "",
       "variants_tried": 1
     },
@@ -1589,7 +1589,7 @@
       "success": true,
       "decoded_text": "(01)08901234567944(17)261220(10)AMLTEST06",
       "winning_stage": "original",
-      "time_ms": 7.1,
+      "time_ms": 5.8,
       "flag": "<BETTER>",
       "variants_tried": 1
     },
@@ -1602,7 +1602,7 @@
       "success": true,
       "decoded_text": "(01)08901234567944(17)261220(10)AMLTEST06",
       "winning_stage": "original",
-      "time_ms": 7.6,
+      "time_ms": 7.5,
       "flag": "",
       "variants_tried": 1
     },
@@ -1615,7 +1615,7 @@
       "success": true,
       "decoded_text": "(01)08901234567944(17)261220(10)AMLTEST06",
       "winning_stage": "grayscale_rot270",
-      "time_ms": 365.1,
+      "time_ms": 296.0,
       "flag": "<BETTER>",
       "variants_tried": 8
     },
@@ -1628,7 +1628,7 @@
       "success": true,
       "decoded_text": "(01)08901234567944(17)261220(10)AMLTEST06",
       "winning_stage": "original",
-      "time_ms": 6.9,
+      "time_ms": 5.0,
       "flag": "",
       "variants_tried": 1
     },
@@ -1641,7 +1641,7 @@
       "success": true,
       "decoded_text": "(01)08901234567944(17)261220(10)AMLTEST06",
       "winning_stage": "original",
-      "time_ms": 8.3,
+      "time_ms": 5.6,
       "flag": "",
       "variants_tried": 1
     },
@@ -1654,7 +1654,7 @@
       "success": true,
       "decoded_text": "(01)08901234567944(17)261220(10)AMLTEST06",
       "winning_stage": "original",
-      "time_ms": 7.7,
+      "time_ms": 6.9,
       "flag": "",
       "variants_tried": 1
     },
@@ -1667,7 +1667,7 @@
       "success": true,
       "decoded_text": "(01)08901234567944(17)261220(10)AMLTEST06",
       "winning_stage": "clahe_otsu",
-      "time_ms": 336.3,
+      "time_ms": 239.3,
       "flag": "",
       "variants_tried": 14
     },
@@ -1680,7 +1680,7 @@
       "success": false,
       "decoded_text": "",
       "winning_stage": "-",
-      "time_ms": 490.1,
+      "time_ms": 320.8,
       "flag": "",
       "variants_tried": 26
     },
@@ -1693,7 +1693,7 @@
       "success": false,
       "decoded_text": "",
       "winning_stage": "-",
-      "time_ms": 408.3,
+      "time_ms": 313.6,
       "flag": "",
       "variants_tried": 26
     },
@@ -1706,7 +1706,7 @@
       "success": true,
       "decoded_text": "(01)08901234567944(17)261220(10)AMLTEST06",
       "winning_stage": "original",
-      "time_ms": 5.8,
+      "time_ms": 12.4,
       "flag": "",
       "variants_tried": 1
     },
@@ -1719,7 +1719,7 @@
       "success": false,
       "decoded_text": "",
       "winning_stage": "-",
-      "time_ms": 525.5,
+      "time_ms": 307.6,
       "flag": "",
       "variants_tried": 26
     },
@@ -1732,7 +1732,7 @@
       "success": true,
       "decoded_text": "(01)08901234567944(17)261220(10)AMLTEST06",
       "winning_stage": "original",
-      "time_ms": 9.0,
+      "time_ms": 5.4,
       "flag": "",
       "variants_tried": 1
     },
@@ -1745,7 +1745,7 @@
       "success": true,
       "decoded_text": "(01)08901234567944(17)261220(10)AMLTEST06",
       "winning_stage": "original",
-      "time_ms": 10.0,
+      "time_ms": 5.6,
       "flag": "",
       "variants_tried": 1
     },
@@ -1758,7 +1758,7 @@
       "success": true,
       "decoded_text": "(01)08901234567944(17)261220(10)AMLTEST06",
       "winning_stage": "original",
-      "time_ms": 21.4,
+      "time_ms": 9.9,
       "flag": "",
       "variants_tried": 1
     },
@@ -1771,7 +1771,7 @@
       "success": true,
       "decoded_text": "(01)08901234567944(17)261220(10)AMLTEST06",
       "winning_stage": "original",
-      "time_ms": 9.1,
+      "time_ms": 5.1,
       "flag": "",
       "variants_tried": 1
     },
@@ -1784,7 +1784,7 @@
       "success": true,
       "decoded_text": "(01)08901234567944(17)261220(10)AMLTEST06",
       "winning_stage": "original",
-      "time_ms": 10.2,
+      "time_ms": 3.0,
       "flag": "",
       "variants_tried": 1
     },
@@ -1797,7 +1797,7 @@
       "success": true,
       "decoded_text": "(01)08901234567944(17)261220(10)AMLTEST06",
       "winning_stage": "original",
-      "time_ms": 8.5,
+      "time_ms": 3.3,
       "flag": "",
       "variants_tried": 1
     },
@@ -1810,7 +1810,7 @@
       "success": true,
       "decoded_text": "(01)08901234567944(17)261220(10)AMLTEST06",
       "winning_stage": "original",
-      "time_ms": 11.2,
+      "time_ms": 5.1,
       "flag": "",
       "variants_tried": 1
     },
@@ -1823,7 +1823,7 @@
       "success": true,
       "decoded_text": "(01)08901234567944(17)261220(10)AMLTEST06",
       "winning_stage": "original",
-      "time_ms": 12.9,
+      "time_ms": 3.4,
       "flag": "",
       "variants_tried": 1
     },
@@ -1836,7 +1836,7 @@
       "success": true,
       "decoded_text": "(01)08901234567944(17)261220(10)AMLTEST06",
       "winning_stage": "original",
-      "time_ms": 8.8,
+      "time_ms": 4.1,
       "flag": "",
       "variants_tried": 1
     },
@@ -1849,7 +1849,7 @@
       "success": true,
       "decoded_text": "(01)08901234567944(17)261220(10)AMLTEST06",
       "winning_stage": "original",
-      "time_ms": 9.1,
+      "time_ms": 3.2,
       "flag": "",
       "variants_tried": 1
     }

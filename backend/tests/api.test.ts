@@ -134,6 +134,31 @@ describe('POST /api/scan/decode', () => {
     expect(res.status).toBe(422);
   });
 
+  it('returns 422 when the GTIN check digit is invalid', async () => {
+    const res = await request(app)
+      .post('/api/scan/decode')
+      .send({
+        rawData: '(01)08901234567891(17)261231(10)TESTBATCH001',
+        symbology: 'DATA_MATRIX',
+        scanMethod: 'camera',
+      });
+    expect(res.status).toBe(422);
+    expect(res.body.success).toBe(false);
+    expect(JSON.stringify(res.body.details)).toContain('check digit');
+  });
+
+  it('accepts a valid check-digit GTIN', async () => {
+    const res = await request(app)
+      .post('/api/scan/decode')
+      .send({
+        rawData: '(01)09999999999901(17)261231(10)TESTBATCH001',
+        symbology: 'DATA_MATRIX',
+        scanMethod: 'camera',
+      });
+    expect([200, 404]).toContain(res.status);   // decode+parse ok (404 = no DB record is fine)
+    expect(res.body.success === true || res.body.gs1Data?.gtin === '09999999999901').toBe(true);
+  });
+
   it('returns 400 for missing rawData', async () => {
     const res = await request(app)
       .post('/api/scan/decode')
