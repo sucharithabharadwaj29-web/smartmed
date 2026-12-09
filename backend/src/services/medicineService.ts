@@ -53,6 +53,61 @@ export async function getMedicineById(id: string): Promise<unknown> {
   return medicine ? enrichMedicine(medicine) : null;
 }
 
+/**
+ * Update a medicine record by id.
+ * Only the provided fields are updated (partial update).
+ * GTIN, when supplied, must pass the GS1 Modulo-10 check digit.
+ */
+export async function updateMedicine(
+  id: string,
+  updates: Record<string, unknown>
+): Promise<{ updated: boolean; medicine?: unknown; message: string }> {
+  // Validate GTIN check digit if GTIN is being changed
+  if (updates.gtin !== undefined) {
+    const { validateGTINCheckDigit } = await import('../services/gs1Parser');
+    if (typeof updates.gtin !== 'string' || !validateGTINCheckDigit(updates.gtin)) {
+      return { updated: false, message: 'GTIN must be 14 digits with a valid GS1 Modulo-10 check digit' };
+    }
+  }
+
+  // Uniqueness guard: gtin+batch combination must not collide with another record
+  if (updates.gtin !== undefined || updates.batchNumber !== undefined) {
+    const existing = await Medicine.findById(id).lean();
+    if (!existing) return { updated: false, message: 'Medicine not found' };
+    const newGtin  = (updates.gtin as string)        ?? (existing as { gtin: string }).gtin;
+    const newBatch = (updates.batchNumber as string)  ?? (existing as { batchNumber: string }).batchNumber;
+    const clash = await Medicine.findOne({
+      _id: { $ne: id },
+      gtin: newGtin,
+      batchNumber: newBatch,
+    }).lean();
+    if (clash) {
+      return { updated: false, message: 'Another record already uses this GTIN + batch combination' };
+    }
+  }
+
+  const updated = await Medicine.findByIdAndUpdate(
+    id,
+    { $set: updates },
+    { new: true, runValidators: true }
+  ).lean();
+
+  if (!updated) return { updated: false, message: 'Medicine not found' };
+  return { updated: true, medicine: enrichMedicine(updated), message: 'Medicine updated' };
+}
+
+/**
+ * Delete a medicine record by id.
+ * Related scan-history records are preserved (their medicine reference becomes stale/null).
+ */
+export async function deleteMedicine(
+  id: string
+): Promise<{ deleted: boolean; message: string }> {
+  const deleted = await Medicine.findByIdAndDelete(id).lean();
+  if (!deleted) return { deleted: false, message: 'Medicine not found' };
+  return { deleted: true, message: 'Medicine deleted' };
+}
+
 export async function getAllMedicines(
   page = 1,
   limit = 20,

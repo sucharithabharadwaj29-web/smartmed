@@ -1,6 +1,66 @@
-import { parseGS1, parseGS1Date } from '../src/services/gs1Parser';
+import { parseGS1, parseGS1Date, validateGTINCheckDigit } from '../src/services/gs1Parser';
 
 describe('GS1 Parser', () => {
+  describe('validateGTINCheckDigit', () => {
+    it('accepts a known-valid GTIN-14 (test barcode 1)', () => {
+      expect(validateGTINCheckDigit('08901234567890')).toBe(true);
+    });
+
+    it('accepts other known-valid GTINs (test barcodes 2–6, seed records)', () => {
+      expect(validateGTINCheckDigit('08901234567906')).toBe(true);
+      expect(validateGTINCheckDigit('08901234567913')).toBe(true);
+      expect(validateGTINCheckDigit('08901234567920')).toBe(true);
+      expect(validateGTINCheckDigit('08901234567937')).toBe(true);
+      expect(validateGTINCheckDigit('08901234567944')).toBe(true);
+      expect(validateGTINCheckDigit('08901234567807')).toBe(true);
+      expect(validateGTINCheckDigit('08901234567852')).toBe(true);
+      expect(validateGTINCheckDigit('09999999999901')).toBe(true);
+    });
+
+    it('rejects a GTIN with a wrong check digit', () => {
+      // Same body as the valid 08901234567890, but check digit 1 instead of 0
+      expect(validateGTINCheckDigit('08901234567891')).toBe(false);
+    });
+
+    it('rejects the legacy invalid seed sequence 0890123456789X', () => {
+      expect(validateGTINCheckDigit('08901234567891')).toBe(false);
+      expect(validateGTINCheckDigit('08901234567892')).toBe(false);
+      expect(validateGTINCheckDigit('08901234567897')).toBe(false);
+    });
+
+    it('rejects non-14-digit input', () => {
+      expect(validateGTINCheckDigit('123')).toBe(false);
+      expect(validateGTINCheckDigit('')).toBe(false);
+      expect(validateGTINCheckDigit('0890123456789')).toBe(false);      // 13 digits
+      expect(validateGTINCheckDigit('089012345678901')).toBe(false);   // 15 digits
+    });
+
+    it('rejects non-numeric input', () => {
+      expect(validateGTINCheckDigit('08901234567AB9')).toBe(false);
+    });
+  });
+
+  describe('parseGS1 GTIN check-digit enforcement', () => {
+    it('marks a scan invalid when the GTIN check digit is wrong', () => {
+      const result = parseGS1('(01)08901234567891(17)260131(10)BATCH1');
+      expect(result.isValid).toBe(false);
+      expect(result.gtin).toBeUndefined();
+      expect(result.errors.some((e) => e.includes('check digit'))).toBe(true);
+    });
+
+    it('still accepts a valid GTIN scan', () => {
+      const result = parseGS1('(01)08901234567890(17)260131(10)BATCH1');
+      expect(result.isValid).toBe(true);
+      expect(result.gtin).toBe('08901234567890');
+    });
+
+    it('does not allow a bad GTIN to be rescued by a batch number', () => {
+      const result = parseGS1('(01)08901234567891(10)BATCH1');
+      expect(result.gtinCheckFailed).toBe(true);
+      expect(result.isValid).toBe(false);   // lookup must never happen
+    });
+  });
+
   describe('parseGS1Date', () => {
     it('parses a standard YYMMDD date correctly', () => {
       const date = parseGS1Date('260131');
