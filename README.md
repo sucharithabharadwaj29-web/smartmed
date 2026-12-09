@@ -1,3 +1,4 @@
+# smartmed
 # SmartMed — Medicine Identification System
 
 SmartMed reads GS1 QR codes and DataMatrix barcodes from medicine packaging to retrieve batch details and expiry information from a database — even when the printed text on a blister strip is cut off or unreadable.
